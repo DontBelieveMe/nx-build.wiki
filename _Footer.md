@@ -1,0 +1,2 @@
+This wiki is a work in progress and aims to provide comprehensive documentation on not only the `nx-build` project but documentation for file formats and common processes in the build system world.  
+Any help expanding this wiki is more than welcome
