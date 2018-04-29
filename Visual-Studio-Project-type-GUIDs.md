@@ -10,3 +10,5 @@
 | C++           | `{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}` |
 | VB            | `{F184B08F-C81C-45F6-A57F-5ABD9991F28F}` |
 | F#            | `{F2A71F9B-5D33-465A-A702-920D77279786}` |
+
+https://www.codeproject.com/Reference/720512/List-of-Visual-Studio-Project-Type-GUIDs
