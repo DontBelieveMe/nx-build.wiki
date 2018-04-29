@@ -32,6 +32,8 @@ The project GUID states the type of the project. Common ones are listed below (a
 | VB            | `{F184B08F-C81C-45F6-A57F-5ABD9991F28F}` | `.vbproj`      |
 | F#            | `{F2A71F9B-5D33-465A-A702-920D77279786}` | `.fsproj`      |
 
+A full list is available [here](https://github.com/DontBelieveMe/nx-build/wiki/Visual-Studio-Project-type-GUIDs)
+
 A full example of a whole project declaration would be  
 ```
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "MainProject", "MainProject.vcxproj", "{8CDD8387-B905-44A8-B5D507BB50E05BEA}"  
