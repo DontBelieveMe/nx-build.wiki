@@ -45,6 +45,7 @@ There can be multiple of these declarations after each other (to denote multiple
 
 ### Example solution file.
 ```
+Microsoft Visual Studio Solution File, Format Version 12.00
 Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "ProjectName", "ProjectPath.vcxproj", "{8CDD8387-B905-44A8-B5D507BB50E05BEA}"  
 EndProject  
 Global  
