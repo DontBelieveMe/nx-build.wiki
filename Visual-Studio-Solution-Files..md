@@ -3,9 +3,13 @@ Visual Studio solution files use a custom configuration language.
 
 ### Format
 #### File Header
-All solution files must start with the version header  
-`Microsoft Visual Studio Solution File, Format Version xx.xx`   
-Where `xx.xx` is the version of the configuration language to use. The various versions and their associated Visual Studio Versions are listed below.
+All solution files must start with the version header 
+```
+Microsoft Visual Studio Solution File, Format Version xx.xx
+```
+where `xx.xx` is the version of the configuration language to use.  
+
+The various versions and their associated Visual Studio Versions are listed below.
 
 | Visual Studio Version  | Solution Format Version |
 | -----------------------| ----------------------- |
