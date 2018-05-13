@@ -25,7 +25,22 @@
 | Model View Controller v3 (MVC 3) | `{E53F8FEA-EAE0-44A6-8774-FFD645390401}` |
 | Model View Controller v4 (MVC 4) | `{E3E379DF-F4C6-4180-9B81-6769533ABE47}` |
 | Model View Controller v5 (MVC 5) | `{349C5851-65DF-11DA-9384-00065B846F21}` |
-| VB            | `{F184B08F-C81C-45F6-A57F-5ABD9991F28F}` |
 
+| Mono for Android | `{EFBA0AD7-5A72-4C68-AF49-83D382785DCF}` |
+| MonoTouch | `	{6BC8ED88-2882-458C-8E55-DFD12B67127B}` |
+| MonoTouch Binding | `{F5B4F3BC-B597-4E2B-B552-EF5D8A32436F}` |
+| Portable Class Library | `{786C830F-07A1-408B-BD7F-6EE04809D6DB}` |
+| Project Folders | `{66A26720-8FB5-11D2-AA7E-00C04F688DDE}` |
+| SharePoint (c#) | `{593B0543-81F6-4436-BA1E-4747859CAAE2}` |
+| SharePoint (VB.Net) | `{EC05E597-79D4-47f3-ADA0-324C4F7C7484}` |
+| SharePoint Workflow | `{F8810EC1-6754-47FC-A15F-DFABD2E3FA90}` |
+| Silverlight | `{A1591282-1198-4647-A2B1-27E5FF5F6F3B}` |
+| Smart Device (C#) | `{4D628B5B-2FBC-4AA6-8C16-197242AEB884}` |
+| Smart Device (VB.Net) | `{68B1623D-7FB9-47D8-8664-7ECEA3297D4F}` |
+| Solution Folder | `{2150E333-8FDC-42A3-9474-1A3956D46DE8}` |
+| Test | `{3AC096D0-A1C2-E12C-1390-A8335801FDAB}` |
+| Universal Windows Class Library | `{A5A43C5B-DE2A-4C0C-9213-0A381AF9435A}` |
+| VB            | `{F184B08F-C81C-45F6-A57F-5ABD9991F28F}` |
+| Visual Database Tools | `{C252FEB5-A946-4202-B1D4-9916A0590387}` |
 
 https://www.codeproject.com/Reference/720512/List-of-Visual-Studio-Project-Type-GUIDs
